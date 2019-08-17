@@ -5,8 +5,8 @@
 * Connectivity - USB type C. (micro if too difficult). For programming & Charging. (AT commands?).
 * Battery - Fitting Li-po.
 * _??? Charger - Charger IC._
-* **???** Programming - USB to UART converter.
-* **???** Sensors - Accelerometer and Gyroscope.
+* _??? Programming - USB to UART converter._
+* _??? Sensors - Accelerometer and Gyroscope._
 * Real-time clock - 32K Quartz.
 * Input - 3 buttons (probbably scroll wheel).
 * Indication - single color or RGB LED (if there is IO pin left on MCU).
