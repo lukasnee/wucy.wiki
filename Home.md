@@ -1,6 +1,6 @@
 # Thera hardware features:
 * **Computer - ESP32-PICO-D4 MCU (WiFi & BLE).**
-* ** Display - SSD1351 (128x128 18-bit color OLED).**
+* **Display - SSD1351 (128x128 18-bit color OLED).**
 * Storage - microSD card slot.
 * Connectivity - USB type C. (micro if too difficult). For programming & Charging. (AT commands?).
 * Battery - Fitting Li-po.
