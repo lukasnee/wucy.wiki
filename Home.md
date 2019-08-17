@@ -11,6 +11,6 @@ Thera hardware features:
 
 ***
 
-![](https://i.imgur.com/nOKRHqQ.png)
-First design sketch. (46x37 mm).
+![First design sketch. (46x37 mm).](https://i.imgur.com/nOKRHqQ.png)
+
 
